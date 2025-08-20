@@ -36,11 +36,11 @@
 
 ## **Checklist de Implementação — Aula 02**
 
-- [ ] **Registrar o Bloc na Aplicação**
-  - [ ] Utilizar `BlocProvider`
-  - [ ] Utilizar `MultiBlocProvider` (se necessário)
+- [x ] **Registrar o Bloc na Aplicação**
+  - [ x ] Utilizar `BlocProvider`
+  - [ x ] Utilizar `MultiBlocProvider` (se necessário)
 
-- [ ] **Consumir o Bloc na Tela de Login**
-  - [ ] Utilizar `BlocBuilder`
-  - [ ] Utilizar `BlocListener`
-  - [ ] Utilizar `BlocConsumer`
+- [ x ] **Consumir o Bloc na Tela de Login**
+  - [ x ] Utilizar `BlocBuilder`
+  - [ x ] Utilizar `BlocListener`
+  - [ x ] Utilizar `BlocConsumer`
